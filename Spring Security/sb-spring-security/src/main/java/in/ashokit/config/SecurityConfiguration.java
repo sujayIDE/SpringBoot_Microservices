@@ -22,9 +22,6 @@ import javax.sql.DataSource;
 @Configuration
 public class SecurityConfiguration {
 
-    @Autowired
-    DataSource dataSource;
-
     @Bean
     public SecurityFilterChain filterChain(HttpSecurity httpSecurity){
         httpSecurity.authorizeHttpRequests(
