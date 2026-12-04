@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: Eureka-service-app
+
+eureka:
+  client:
+    register-with-eureka: false
+    fetch-registry: false
+    service-url:
+      defaultZone: http://localhost:8071/eureka
+
+server:
+  port: 8071
