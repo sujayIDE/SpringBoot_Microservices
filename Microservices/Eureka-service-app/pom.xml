@@ -9,7 +9,7 @@
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
     <groupId>in.ashokit</groupId>
-    <artifactId>Eureka-service-app</artifactId>
+    <artifactId>Eureka-server-app</artifactId>
     <version>0.0.1-SNAPSHOT</version>
     <name>Eureka-service-app</name>
     <description>Eureka-service-app</description>
