@@ -1,4 +1,7 @@
 package in.ashokit.repository;
 
-public class OrderRepository {
+import in.ashokit.entity.Order;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface OrderRepository extends JpaRepository<Order,Long> {
 }
