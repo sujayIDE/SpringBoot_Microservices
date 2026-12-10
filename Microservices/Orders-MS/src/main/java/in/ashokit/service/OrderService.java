@@ -26,7 +26,7 @@ public class OrderService {
 
     private final OrderRepository orderRepository;
 
-    private final WebClient.Builder webCliBuilder;
+//    private final WebClient.Builder webCliBuilder;
 
     private final InventoryClient inventoryClient;
 
