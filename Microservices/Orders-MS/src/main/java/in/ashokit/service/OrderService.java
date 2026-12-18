@@ -1,6 +1,5 @@
 package in.ashokit.service;
 
-
 import in.ashokit.dto.InventoryResponse;
 import in.ashokit.dto.OrderLineItemsDto;
 import in.ashokit.dto.OrderRequest;
@@ -38,25 +37,29 @@ public class OrderService {
         List<String> skuCodes = order.getOrderLineItemsList().stream()
                 .map(OrderLineItems::getSkuCode).toList();
 
-        return Mono.fromSupplier(() -> {
+        return Mono.fromCallable(() -> {
 
             ResponseEntity<List<InventoryResponse>> response =
                     inventoryClient.checkStock(skuCodes);
 
-            List<InventoryResponse> body = response.getBody();
+          if(response!=null)
+          {
+              List<InventoryResponse> body = response.getBody();
 
-            boolean allProductsInStock = body != null &&
-                    !body.isEmpty() &&
-                    body.stream()
-                            .allMatch(InventoryResponse::getIsInStock);
+              boolean allProductsInStock = body != null &&
+                      !body.isEmpty() &&
+                      body.stream()
+                              .allMatch(InventoryResponse::getIsInStock);
 
-            if (allProductsInStock) {
-                orderRepository.save(order);
-                return "Order placed successfully";
+              if (allProductsInStock) {
+                  orderRepository.save(order);
+                  return "Order placed successfully";
+              }else{
+                  return "Out of stock, please try again later";
+              }
+          }else{
+              return "Inventory service has an issue";
             }
-
-            return "Out of stock, please try again later";
-
         }).subscribeOn(Schedulers.boundedElastic());
 
         //check in inventory if that order is available in stock or not
@@ -84,11 +87,21 @@ public class OrderService {
 
 
     private Order getOrderObject(OrderRequest orderRequest) {
-        List<OrderLineItemsDto> orderLineItemsListDto = orderRequest.getOrderLineItemsListDto();
+
+        List<OrderLineItemsDto> orderLineItemsListDto =
+                orderRequest.getOrderLineItemsListDto();
+
+        if (orderLineItemsListDto == null ||
+                orderLineItemsListDto.isEmpty()) {
+            throw new IllegalArgumentException(
+                    "Order must contain at least one item"
+            );
+        }
+
         List<OrderLineItems> orderLineItemsList = new ArrayList<>();
 
-        for(OrderLineItemsDto dto : orderLineItemsListDto) {
-            OrderLineItems  orderLineItems = mapToOrderLineItem(dto);
+        for (OrderLineItemsDto dto : orderLineItemsListDto) {
+            OrderLineItems orderLineItems = mapToOrderLineItem(dto);
             orderLineItemsList.add(orderLineItems);
         }
 
@@ -97,7 +110,6 @@ public class OrderService {
         order.setOrderLineItemsList(orderLineItemsList);
 
         return order;
-
     }
 
     private OrderLineItems mapToOrderLineItem(OrderLineItemsDto dto) {

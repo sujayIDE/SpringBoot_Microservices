@@ -1,4 +1,8 @@
 package in.ashokit.repository;
 
-public class BankingRepository {
+import in.ashokit.entity.BankingEntity;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface BankingRepository extends JpaRepository<BankingEntity,Long> {
+    boolean existsByAccountNumber(Long accountNumber);
 }

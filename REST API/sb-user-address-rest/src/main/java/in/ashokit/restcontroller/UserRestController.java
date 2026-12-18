@@ -3,6 +3,7 @@ package in.ashokit.restcontroller;
 import in.ashokit.entity.UserEntity;
 import in.ashokit.service.UserService;
 import io.swagger.v3.oas.annotations.Operation;
+import io.swagger.v3.oas.annotations.Parameter;
 import io.swagger.v3.oas.annotations.tags.Tag;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
@@ -28,7 +29,7 @@ public class UserRestController {
     }
 
     @PutMapping("/update/{id}")
-    public ResponseEntity<UserEntity> updateUser(@PathVariable Integer id,@RequestBody UserEntity userEntity)
+    public ResponseEntity<UserEntity> updateUser(@Parameter(description = "this will take template variable and assign to the method parameter")@PathVariable Integer id,@RequestBody UserEntity userEntity)
     {
         UserEntity updateUser = userService.updateUser(id, userEntity);
         if(updateUser!=null)

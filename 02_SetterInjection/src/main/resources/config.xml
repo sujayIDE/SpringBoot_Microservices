@@ -8,4 +8,4 @@
 </bean>
 
 <bean id="is" class="in.ashokit.bean.InventoryService"></bean>
-</beans>
+</beans>	

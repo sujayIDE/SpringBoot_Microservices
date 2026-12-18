@@ -19,7 +19,7 @@ public class InventoryRestController {
     @Autowired
     private InventoryService inventoryService;
 
-    @GetMapping
+    @GetMapping("/stock")
     public ResponseEntity<List<InventoryResponse>> isInStock(@RequestParam List<String> skuCodes)
     {
         List<InventoryResponse> inStock = inventoryService.isInStock(skuCodes);

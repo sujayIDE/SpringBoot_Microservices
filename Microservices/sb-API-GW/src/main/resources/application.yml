@@ -1,0 +1,38 @@
+
+server:
+  port: 8080
+
+spring:
+  application:
+    name: API-GATEWAY
+
+  cloud:
+    gateway:
+      server:
+        webmvc:
+          routes:
+            - id: product-service
+              uri: lb://PRODUCTS-MS
+              predicates:
+                - Path=/api/products/**
+
+            - id: order-service
+              uri: lb://ORDERS-MS
+              predicates:
+                - Path=/api/order/**
+
+            - id: inventory-service
+              uri: lb://INVENTORY-MS
+              predicates:
+                - Path=/api/inventory/**
+
+eureka:
+  client:
+    register-with-eureka: true
+    fetch-registry: true
+    registry-fetch-interval-seconds: 5
+    service-url:
+      defaultZone: http://localhost:8071/eureka/
+  instance:
+    prefer-ip-address: true
+    instance-id: ${spring.cloud.client.ip-address}:${spring.application.name}:${server.port}

@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="40e25cb7-fa14-4588-891c-708da2e71b31" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/../../02_SetterInjection/src/main/resources/config.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../02_SetterInjection/src/main/resources/config.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../02_SetterInjection/target/classes/META-INF/maven/in.ashokit/02_SetterInjection/pom.properties" beforeDir="false" afterPath="$PROJECT_DIR$/../../02_SetterInjection/target/classes/META-INF/maven/in.ashokit/02_SetterInjection/pom.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../02_SetterInjection/target/classes/config.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../02_SetterInjection/target/classes/config.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../03_ConstructorInjection/target/classes/META-INF/maven/in.ashokit/03_ConstructorInjection/pom.properties" beforeDir="false" afterPath="$PROJECT_DIR$/../../03_ConstructorInjection/target/classes/META-INF/maven/in.ashokit/03_ConstructorInjection/pom.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../03_ConstructorInjection/target/classes/in/ashokit/main/Main.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../03_ConstructorInjection/target/classes/in/ashokit/main/Main.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../03_ConstructorInjection/target/test-classes/in/ashokit/AppTest.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../03_ConstructorInjection/target/test-classes/in/ashokit/AppTest.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../REST API/sb-user-rest/src/main/java/in/ashokit/entity/UserEntity.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../REST API/sb-user-rest/src/main/java/in/ashokit/entity/UserEntity.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Spring MVC/List/src/in/ashokit/Fruits.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Spring MVC/List/src/in/ashokit/NullValues.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Spring MVC/List/src/in/ashokit/RemoveDuplicate.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Spring MVC/sb-hello/src/main/java/in/ashokit/controller/HelloController.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Spring MVC/sb-hello/src/main/java/in/ashokit/controller/HelloController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Spring MVC/sb-hello/src/main/resources/templates/index-page.html" beforeDir="false" afterPath="$PROJECT_DIR$/../../Spring MVC/sb-hello/src/main/resources/templates/index-page.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Spring MVC/sb-login-mvc/src/main/java/in/ashokit/controller/LoginController.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Spring MVC/sb-login-mvc/src/main/java/in/ashokit/controller/LoginController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Spring MVC/sb-login-mvc/src/main/java/in/ashokit/entity/LoginEntity.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Spring MVC/sb-login-mvc/src/main/java/in/ashokit/entity/LoginEntity.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Spring MVC/sb-login-mvc/src/main/java/in/ashokit/repository/LoginRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Spring MVC/sb-login-mvc/src/main/java/in/ashokit/repository/LoginRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Spring MVC/sb-login-mvc/src/main/java/in/ashokit/service/LoginService.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Spring MVC/sb-login-mvc/src/main/java/in/ashokit/service/LoginService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Spring MVC/sb-login-mvc/src/main/resources/templates/failure-page.html" beforeDir="false" afterPath="$PROJECT_DIR$/../../Spring MVC/sb-login-mvc/src/main/resources/templates/failure-page.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Spring MVC/sb-login-mvc/src/main/resources/templates/login-page.html" beforeDir="false" afterPath="$PROJECT_DIR$/../../Spring MVC/sb-login-mvc/src/main/resources/templates/login-page.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Spring MVC/sb-login-mvc/src/main/resources/templates/success-page.html" beforeDir="false" afterPath="$PROJECT_DIR$/../../Spring MVC/sb-login-mvc/src/main/resources/templates/success-page.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Spring MVC/sb-registration-mvc/src/main/resources/static/registration-page.html" beforeDir="false" afterPath="$PROJECT_DIR$/../../Spring MVC/sb-registration-mvc/src/main/resources/static/registration-page.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../sb-helloworld-demo/src/main/java/in/ashokit/bean/HellowWorldBean.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../sb-helloworld-demo/src/main/java/in/ashokit/bean/HellowWorldBean.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../sb-helloworld-demo/src/main/java/in/ashokit/runner/MyRunner.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../sb-helloworld-demo/src/main/java/in/ashokit/runner/MyRunner.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../sb-helloworld-demo/src/main/resources/banner.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../../sb-helloworld-demo/src/main/resources/banner.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../sb-jdbc-rowmapper/src/main/java/in/ashokit/SbJdbcRowmapperApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../sb-jdbc-rowmapper/src/main/java/in/ashokit/SbJdbcRowmapperApplication.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../sb-jdbc-rowmapper/src/main/java/in/ashokit/mapper/EmployeeMapper.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../sb-jdbc-rowmapper/src/main/java/in/ashokit/mapper/EmployeeMapper.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../sb-jdbc-rowmapper/src/main/java/in/ashokit/model/Employee.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../sb-jdbc-rowmapper/src/main/java/in/ashokit/model/Employee.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../sb-jdbc-rowmapper/src/main/java/in/ashokit/repository/EmployeeRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../sb-jdbc-rowmapper/src/main/java/in/ashokit/repository/EmployeeRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../sb-jdbc-rowmapper/src/main/java/in/ashokit/runner/MyRunner.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../sb-jdbc-rowmapper/src/main/java/in/ashokit/runner/MyRunner.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../sb-jdbc-templateclass/src/main/java/in/ashokit/repository/EmployeeDao.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../sb-jdbc-templateclass/src/main/java/in/ashokit/repository/EmployeeDao.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../sb-jdbc-templateclass/src/main/java/in/ashokit/runner/MyRunner.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../sb-jdbc-templateclass/src/main/java/in/ashokit/runner/MyRunner.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../.." />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "sujayIDE"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/sujayIDE/SpringBoot_Microservices.git",
+    "accountId": "a1da9d27-c57a-43c4-8060-0aea5d985626"
+  }
+}]]></component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="mavenHomeTypeForPersistence" value="WRAPPER" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 3,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3M2Hg902PfLwkAp47LmXFrBbY7u" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "com.poratu.idea.plugins.tomcat.setting.TomcatServersConfigurable"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration default="true" type="GroovyScriptRunConfiguration" factoryName="Groovy">
+      <setting name="path" value="" />
+      <setting name="vmparams" value="" />
+      <setting name="params" value="" />
+      <setting name="workDir" value="file://$PROJECT_DIR$" />
+      <setting name="debug" value="false" />
+      <setting name="addClasspath" value="true" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="JetRunConfigurationType">
+      <module name="sb-one-to-many-jpa" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
+      <module name="sb-one-to-many-jpa" />
+      <option name="filePath" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-34e2839f716b-intellij.indexing.shared.core-IU-262.9437.185" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.9437.185" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="40e25cb7-fa14-4588-891c-708da2e71b31" name="Changes" comment="" />
+      <created>1794541853942</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1794541853942</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>

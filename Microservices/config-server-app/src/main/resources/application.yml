@@ -7,3 +7,6 @@ spring:
       server:
         git:
           uri: https://github.com/sujayIDE/Config_Server_Repo.git
+
+server:
+  port: 8095

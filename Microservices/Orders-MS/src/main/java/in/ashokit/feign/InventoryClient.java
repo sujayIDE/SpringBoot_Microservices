@@ -10,7 +10,7 @@ import org.springframework.web.bind.annotation.RequestBody;
 import java.util.List;
 
 @Component
-@FeignClient(name = "INVENTORY-MS")
+@FeignClient(name = "INVENTORY-MS",fallback = InventoryClientFallback.class)
 public interface InventoryClient {
 
     @GetMapping("/api/inventory/stock")
